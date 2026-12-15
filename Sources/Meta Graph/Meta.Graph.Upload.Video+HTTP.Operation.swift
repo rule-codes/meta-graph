@@ -10,7 +10,7 @@ extension Meta.Graph.Upload.Video: HTTP.Operation {
         "video-upload"
         Meta.Graph.version
         \.id
-        HTTP.Header.Field<Meta.Graph.Upload.Authorization>(.authorization)
-        HTTP.Header.Field<Meta.Graph.Upload.File>(Meta.Graph.Upload.File.field)
+        HTTP.Header.Field<HTTP.Router.Request, Meta.Graph.Upload.Authorization>(.authorization)
+        HTTP.Header.Field<HTTP.Router.Request, Meta.Graph.Upload.File>(Meta.Graph.Upload.File.field)
     }
 }
